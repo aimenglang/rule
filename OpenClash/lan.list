@@ -1,4 +1,3 @@
-SRC-IP-CIDR,10.10.10.0/24,no-resolve
 DOMAIN-SUFFIX,local
 DOMAIN-SUFFIX,meng.lang
 DOMAIN-KEYWORD,lang
