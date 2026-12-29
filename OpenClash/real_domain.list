@@ -8,3 +8,4 @@ DOMAIN-SUFFIX,bun.com
 DOMAIN-WILDCARD,bun.*
 # 或者匹配包含子域名的情况
 DOMAIN-WILDCARD,*.bun.*
+DOMAIN-WILDCARD,sheetjs.com
