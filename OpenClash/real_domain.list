@@ -3,3 +3,8 @@ DOMAIN-SUFFIX,cdn.alpinelinux.org
 DOMAIN-SUFFIX,alpinelinux.org
 DOMAIN-SUFFIX,npmjs.org
 DOMAIN-SUFFIX,jsr.io
+DOMAIN-SUFFIX,bun.sh
+DOMAIN-SUFFIX,bun.com
+DOMAIN-WILDCARD,bun.*
+# 或者匹配包含子域名的情况
+DOMAIN-WILDCARD,*.bun.*
